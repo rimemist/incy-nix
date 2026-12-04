@@ -35,7 +35,7 @@ let
   sources = {
     x86_64-linux = {
       arch = "x64";
-      hash = "sha256-7E7ePptYSjhqD2LlncCGxQrjGsJmxgcEPNBVf/YC2Zc=";
+      hash = "sha256-tctSqFWd6HKkmbi9Lnm+5jv5qYTwJbxz72/H2KfohWI=";
     };
     aarch64-linux = {
       arch = "arm64";
